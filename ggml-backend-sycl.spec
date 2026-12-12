@@ -26,7 +26,6 @@ Patch5:		0006-sycl-device-skip-arm-neon.patch
 
 BuildRequires:	cmake
 BuildRequires:	ninja
-BuildRequires:	clang
 BuildRequires:	intel-llvm
 BuildRequires:	onemath-devel
 BuildRequires:	onednn-devel
